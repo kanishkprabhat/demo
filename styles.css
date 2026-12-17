@@ -1820,3 +1820,73 @@ dialog::backdrop {
   font-weight: 500;
   box-shadow: var(--shadow-md);
 }
+
+/* Scientific Benefits & Data Table + Share */
+.sci-data-block {
+  margin-block-start: 0.5rem;
+  min-inline-size: 0;
+}
+
+.sci-data-heading {
+  margin: 0 0 0.65rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.sci-data-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+}
+
+.sci-data-table th,
+.sci-data-table td {
+  padding: 0.85rem 1rem;
+  border: 1px solid #d1d5db;
+  text-align: start;
+  vertical-align: middle;
+}
+
+.sci-data-table th {
+  inline-size: 38%;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.sci-data-table td {
+  color: var(--text-body);
+}
+
+.share-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-block-start: 0.9rem;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.25rem;
+  min-block-size: 36px;
+  background: transparent;
+  border: 0;
+  color: var(--brand-teal-dark);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.share-btn:hover {
+  text-decoration: underline;
+}
+
+.share-status {
+  font-size: 0.82rem;
+  color: var(--brand-forest);
+  font-weight: 600;
+}

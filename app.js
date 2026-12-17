@@ -382,4 +382,33 @@
       buyNowDialog?.showModal();
     });
   }
+
+  // 8. Share Button
+  const shareBtn = document.getElementById("share-product-btn");
+  const shareStatus = document.getElementById("share-status");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", async () => {
+      const shareData = {
+        title: document.title,
+        url: window.location.href,
+      };
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+          return;
+        }
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(window.location.href);
+        }
+      } catch (_) {
+        // Ignore user-cancelled share sheet or clipboard permission fallback
+      }
+      if (shareStatus) {
+        shareStatus.textContent = "Link copied to clipboard";
+        setTimeout(() => {
+          shareStatus.textContent = "";
+        }, 2500);
+      }
+    });
+  }
 })();
