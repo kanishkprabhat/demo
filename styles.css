@@ -692,6 +692,15 @@ input {
   color: var(--text-primary);
 }
 
+.product-title__line {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-size: 0.66em;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--brand-plum);
+}
+
 .product-subtitle {
   margin: -0.35rem 0 0;
   font-size: 0.875rem;
